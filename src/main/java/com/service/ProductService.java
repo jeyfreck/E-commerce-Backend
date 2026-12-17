@@ -39,7 +39,7 @@ public class ProductService {
     }
 
     public List<Product> searchByName(String name) {
-        return productRepository.findByNameContainingIgnoreCae(name);
+        return productRepository.findByNameContainingIgnoreCase(name);
     }
 
     public List<Product> filterByCategory(String category) {

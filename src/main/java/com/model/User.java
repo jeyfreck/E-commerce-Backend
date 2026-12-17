@@ -3,7 +3,7 @@ package com.model;
 
 
 
-import org.springframework.data.annotation.Id;
+import jakarta.persistence.Id;
 
 import com.audit.Auditable;
 

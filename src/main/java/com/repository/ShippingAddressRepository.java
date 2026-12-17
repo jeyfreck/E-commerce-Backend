@@ -8,6 +8,6 @@ import com.model.ShippingAddress;
 import com.model.User;
 
 public interface  ShippingAddressRepository extends JpaRepository<ShippingAddress, Long> {
-    List<ShippingAddress> findByUserId(User user);
+    List<ShippingAddress> findByUser(User user);
     
 }

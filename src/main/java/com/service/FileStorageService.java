@@ -8,9 +8,9 @@ import java.nio.file.StandardCopyOption;
 
 import org.springframework.web.multipart.MultipartFile;
 
-import jakarta.persistence.Entity;
+import org.springframework.stereotype.Service;
 
-@Entity
+@Service
 public class FileStorageService {
 
     private final Path uploadDir = Paths.get("uploads");

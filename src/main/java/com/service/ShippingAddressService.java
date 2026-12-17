@@ -35,7 +35,7 @@ public class ShippingAddressService {
         if (userOpt.isEmpty()) {
             throw new RuntimeException("User not found");
         }
-        return shippingAddressRepository.findByUserId(userOpt.get());
+        return shippingAddressRepository.findByUser(userOpt.get());
     }
 
     public void deleteAddress(Long addressId) {
